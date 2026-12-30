@@ -24,55 +24,11 @@
 
 ### 👨‍💻 About Me
 
-```csharp
-namespace Portfolio
-{
-    public sealed class AbdelrahmanReyad
-    {
-        public string Role => ".NET Developer (Backend & Full-Stack)";
-        public string Location => "Nasr City, Cairo, Egypt";
-        public string Education => "B.Sc. in Scientific Computing — Benha University (2025)";
+I'm a **.NET Developer** specializing in building clean, scalable backend and full-stack web applications using **ASP.NET Core**, **Angular**, **EF Core**, and **SQL Server**.
 
-        public string[] CoreStack =>
-        [
-            "C#",
-            "ASP.NET Core (.NET 8 / 10)",
-            "Web API & MVC",
-            "Angular",
-            "Entity Framework Core",
-            "SQL Server",
-            "Clean Architecture & SOLID",
-            "JWT & ASP.NET Core Identity",
-            "Stripe Payments"
-        ];
-
-        public string[] CloudAndDevOps =>
-        [
-            "Docker",
-            "GitHub Actions (CI/CD)",
-            "Azure DevOps",
-            "Microsoft Azure",
-            "Redis",
-            "SignalR",
-            "Serilog"
-        ];
-
-        public string Mission =>
-            "Designing clean, maintainable, production-ready systems with end-to-end ownership.";
-    }
-}
-🎓 Education: B.Sc. in Scientific Computing, Benha University — Faculty of Computers & AI (2025)
-
-📜 Certifications: 7-Month Back-End .NET Diploma (EraaSoft Academy) • Technical Training (iCareer × EraaSoft)
-
-🛠️ Currently Building: EventBooking — a .NET 10 multi-project solution with Clean Architecture, Docker & GitHub Actions CI/CD
-
-🎯 Status: Open to Backend / Full-Stack .NET Developer roles (Egypt & Remote)
-
-🛠️ Tech Stack & Tooling
-Languages & Core Frameworks
-Architecture, Security & Real-Time
-DevOps, Cloud & API Tools
-🚀 Featured Projects
-📊 GitHub Analytics
-📈 Contribution Activity
+- 🎓 **Education:** B.Sc. in Scientific Computing — **Benha University** *(2025)*
+- 📍 **Location:** Nasr City, Cairo, Egypt
+- 📜 **Training:** 7-Month Back-End .NET Diploma (**EraaSoft Academy**) • Technical Training (**iCareer × EraaSoft**)
+- 🚀 **Currently Building:** **EventBooking** (`.NET 10`, Clean Architecture, Docker & GitHub Actions CI/CD)
+- 🎯 **Goal:** Designing maintainable, production-ready systems with end-to-end ownership
+- 💼 **Status:** Open to **Backend / Full-Stack .NET Developer** opportunities (Egypt & Remote)
